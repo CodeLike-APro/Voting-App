@@ -1,0 +1,52 @@
+                                            Voting Application
+
+Question
+
+What to build?
+
+Answer
+
+Build a system where users can vote for a predefined set of candidates.
+
+⸻
+
+Models
+	•	User
+	•	Candidate
+	•	Vote
+
+⸻
+
+Routes
+	•	Authentication routes:
+            /signup: POST - Create a new user account.
+            /login: POST - Login to an existing account. [Aadhaar Card Number & Password]
+
+	•	Voting routes:
+            /candidates: GET - Get the list of candidates.
+            /vote/candidateId: POST - Vote for a specific candidate.
+
+	•	Result display routes:
+            /vote/counts: GET - Get the list of candidates sorted by their vote counts.
+
+    •   User profile:
+            /profile: GET - Get the user's profile information.
+            /profile/passoword: PUT - Change the user's passoword.
+
+	•	Candidate management routes
+            /candidates: POST - Create a new candidate.
+            /candidates/:candidateId: PUT - update an existing candidate.
+            /candidates/:candidateId: DELTE - Delete a candidate from the list.
+
+
+⸻
+
+Application Functionalities
+	1.	User sign up and sign in.
+	2.	Display a list of candidates.
+	3.	A user can vote for only one candidate. Once a vote is cast, the same user cannot vote again.
+	4.	A route that shows the list of candidates with their live vote counts sorted by vote count.
+	5.	User data must include one unique government ID proof called Aadhaar Card.
+	6.	There must be an admin who can manage the candidate table and is not allowed to vote.
+	7.	Users can change their password.
+	8.	Users can log in only using their Aadhaar number and password.

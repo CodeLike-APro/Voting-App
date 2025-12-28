@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (KEEP THIS SECRET!)
+.env
+
+# Mac system files
+.DS_Store
+
+# Logs
+npm-debug.log
+*.log
